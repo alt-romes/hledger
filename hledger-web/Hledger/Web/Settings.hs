@@ -60,7 +60,7 @@ defbaseurl host port =
 -- | The file path on your machine where static files can be found.
 -- StaticFiles.hs uses this (must be separate for TH reasons).
 staticDir :: FilePath
-staticDir = "static"
+staticDir = "hledger-web/static"
 
 -- | The base URL for static files. As you can see by the default
 -- value, this can simply be "static" appended to your application root.

@@ -95,7 +95,7 @@ data App = App
 -- * type Handler = HandlerFor App   -- HandlerT App IO, https://www.yesodweb.com/book/routing-and-handlers#routing-and-handlers_handler_monad
 -- * type Widget = WidgetFor App ()  -- WidgetT App IO (), https://www.yesodweb.com/book/widgets
 --
-mkYesodData "App" $(parseRoutesFile "config/routes")
+mkYesodData "App" $(parseRoutesFile "hledger-web/config/routes")
 
 type AppRoute = Route App
 type Form a = Html -> MForm Handler (FormResult a, Widget)

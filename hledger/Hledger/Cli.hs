@@ -215,6 +215,9 @@ main = handleExit $ withGhcDebug' $ do
 #endif
 #endif
 
+  setBacktraceMechanismState HasCallStackBacktrace True
+  setBacktraceMechanismState IPEBacktrace True
+
   -- 0. let's go!
 
   let
